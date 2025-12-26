@@ -1,0 +1,2 @@
+[26-Dec-25 18:32:39 - INFO] - bot.modules - Modules to load: ['balance', 'bcast', 'check', 'ctime', 'eval', 'fav', 'gen', 'gift', 'guess', 'harem', 'hclaim', 'inlinequery', 'joinlog', 'leaderboard', 'massage', 'mongobg', 'ping', 'rank', 'rarity', 'shop', 'sips', 'start', 'sudo', 'total', 'transfer', 'update', 'upload', 'valentine']
+[26-Dec-25 18:32:42 - INFO] - bot - Bot is now running with Pyrogram framework
